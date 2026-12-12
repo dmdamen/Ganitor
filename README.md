@@ -40,4 +40,4 @@ flatpak run io.github.dmdamen.Ganitor
 
 ## License
 
-GPL-3.0-or-later. See [COPYING](COPYING).
+GPL-2.0-only. See [COPYING](COPYING).
